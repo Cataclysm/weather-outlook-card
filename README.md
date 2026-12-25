@@ -25,7 +25,7 @@ official warnings, and your own outdoor sensors. A click on **Forecast** opens a
 - **Pop-up built in:** a dialog on a computer, a sheet from below on a phone. Or open anything else instead.
 - **Your own sensors:** outdoor temperatures with their curves, fine dust with its limits.
 - Works with every weather integration that offers a forecast: hourly, daily, or by day and night. °C and °F.
-- Follows your theme, units, number and time format. Visual editor. English and German texts built in, other languages use
+- Follows your theme, units, number and time format. Visual editor for every option. English and German texts built in, other languages use
   English and Home Assistant's own words for weather and moon.
 - One JavaScript file, no build step.
 

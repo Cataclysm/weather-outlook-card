@@ -1,12 +1,12 @@
 {
   "name": "weather-outlook-card",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Home Assistant dashboard card: the weather now, the hours and days ahead and official warnings, with a pop-up for the details",
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "test": "node tests/test-card.mjs && node tests/test-warnings.mjs"
+    "test": "node tests/test-card.mjs && node tests/test-warnings.mjs && node tests/test-editor.mjs"
   },
   "devDependencies": {
     "jsdom": "^26.0.0"
