@@ -262,12 +262,12 @@ ha-card.in-box { padding-top:10px; }   /* the header is the box's */
 .hrs .h { font-size:11px; color:var(--secondary-text-color); white-space:nowrap; }
 .hrs ha-icon { display:flex; --mdc-icon-size:20px; color:var(--primary-text-color); }
 .hrs b { font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; }
-.hrs .p { font-size:11px; color:var(--rain); min-height:12px; white-space:nowrap; }
+.hrs .p { font-size:11px; font-variant-numeric:tabular-nums; color:var(--rain); min-height:12px; white-space:nowrap; }
 .hrs > div.frost { background:color-mix(in srgb, var(--frost) 10%, transparent); box-shadow:inset 0 2px 0 color-mix(in srgb, var(--frost) 55%, transparent); }
 .dy { display:grid; grid-template-columns:44px 24px 54px 56px minmax(0, 1fr) 56px; align-items:center; column-gap:8px; height:30px; font-size:13px; }
 .dy .d { color:var(--primary-text-color); white-space:nowrap; }
 .dy ha-icon { display:flex; --mdc-icon-size:20px; color:var(--primary-text-color); }
-.dy .p { font-size:11px; color:var(--rain); text-align:right; white-space:nowrap; }
+.dy .p { font-size:11px; font-variant-numeric:tabular-nums; color:var(--rain); text-align:right; white-space:nowrap; }
 .dy .t { color:var(--secondary-text-color); display:flex; align-items:center; justify-content:flex-end; font-variant-numeric:tabular-nums; }
 .dy .t.hi { color:var(--primary-text-color); }
 .dy .t.frost { color:var(--frost); }
